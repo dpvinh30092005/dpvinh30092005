@@ -34,7 +34,7 @@
 `Java` • `Python` • `JavaScript` • `SQL`
 
 ## Backend
-`Spring Boot` • `Spring Data JPA (Hibernate)` • `RESTful APIs`
+`Spring Boot` • `Swagger` • `Spring AI` • `RESTful APIs`
 
 ## Database
 `PostgreSQL`
