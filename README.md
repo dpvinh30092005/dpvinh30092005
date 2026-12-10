@@ -28,19 +28,17 @@
 ### Core Capabilities
 
 ## Programming Languages
-`Java` • `Python` • `JavaScript` • `SQL`
+`Java`  `Python` • `Golang` • `Rust [foundation (learning)]`
 
-## Backend
-`Spring Boot` • `Swagger` • `Spring AI` • `RESTful APIs`
 
 ## Database
-`PostgreSQL`
+`PostgreSQL` • `Notepad :>`
 
 ## Frontend
 `React` • `Tailwind CSS` • `HTML5` • `CSS3`
 
 ## DevOps & Version Control
-`Docker` • `Git` • `GitHub` 
+`Docker` • `Git` • 
 
 
 ---
