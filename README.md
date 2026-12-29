@@ -28,14 +28,14 @@
 ### Core Capabilities
 
 ## Programming Languages
-`Java`  `Python` • `Golang` • `Rust [foundation (learning)]`
+`Java` • `Python` • `Rust [foundation (learning)]`
 
 
 ## Database
-`PostgreSQL` • `Notepad :>`
+`PostgreSQL` • `SQL Server`
 
 ## Frontend
-`React` • `Tailwind CSS` • `HTML5` • `CSS3`
+`Tailwind CSS` • `HTML5` • `CSS3`
 
 ## DevOps & Version Control
 `Docker` • `Git` • 
